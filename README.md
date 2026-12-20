@@ -1,18 +1,8 @@
-# ma719-project
 # Penguin Analysis
 
 My MA719-7-AU/AT project. It looks at body mass and flipper
 length for three penguin species.
 
-## What is in here
-
-- analysis.ipynb  - the notebook with all the code
-- penguins.csv    - the data
-
-## Main finding
-
-Gentoo penguins are about 1.4 kg heavier on average
-than the other two species.
 # MA719 Project: Penguin Body Mass by Sex
 
 Individual project for MA719 Programming for Data Scientists: a small data analysis of the penguin dataset using Python and pandas.
@@ -28,8 +18,6 @@ Yes. After removing 8 rows with missing values, the 74 males average 4513.2 g an
 ## Files
 
 - `analysis.ipynb` - the analysis: loading and checking the data, cleaning, comparing the sexes, charts and results. The outputs are saved in the notebook.
-- `my_functions.py` - my two functions, `average` and `percent_gap`, each with a docstring. The notebook writes this file.
-- `test_my_functions.py` - six pytest tests for those functions, including edge cases. The notebook writes this file and runs it.
 - `penguins.csv` - the data: 140 rows and 7 columns.
 - `README.md` - this file.
 
@@ -39,4 +27,4 @@ Yes. After removing 8 rows with missing values, the 74 males average 4513.2 g an
 
 ## How to run
 
-Open `analysis.ipynb` in Colab and choose Runtime > Restart session and run all. To run only the tests: `pytest test_my_functions.py -q`.
+Open `analysis.ipynb` in Colab and choose Runtime > Restart session and run all.
