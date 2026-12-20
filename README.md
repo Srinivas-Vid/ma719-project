@@ -20,6 +20,7 @@ Yes. After removing 8 rows with missing values, the 74 males average 4513.2 g an
 - `analysis.ipynb` - the analysis: loading and checking the data, cleaning, comparing the sexes, charts and results. The outputs are saved in the notebook.
 - `penguins.csv` - the data: 140 rows and 7 columns.
 - `README.md` - this file.
+- `MA719-7-AU_2601246_Srinivas_Erramalla_Project Reflection.pdf` - a reflection on 1,000 words covering the four headings, explaining decisions.
 
 ## Data
 
